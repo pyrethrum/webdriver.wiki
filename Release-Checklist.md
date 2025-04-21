@@ -19,3 +19,4 @@ Releases are somewhat manual at this stage.
 10. [ ] push release to Hackage, source and docs - see `dev` folder
 11. [ ] update Stackage
 12. [ ] announce (major versions)
+13. [ ] delete all candidates
