@@ -6,18 +6,18 @@ Releases are somewhat manual at this stage.
    - [ ] update all links in documentation and source by doing a global replace for the date portion of the url
    - [ ] diff the spec from the last version and ensure any api changes are implemented
    - [ ] manually copy the latest endpoints to `endPointsCopiedFromSpc` and errors to `errorsFromSpec`
-2. [ ] build all with cabal.project files pointing to the latest Stackage nightly
-2. [ ] run all unit tests in `webdriver-precore`
-3. [ ] run all unit tests in `webdriver-examples` - note these may be a bit flaky depending on how "the internet" is running. Failures in these demo tests don't necessarily mean the precore API is failing, as long as the integration between the driver and the API is OK we should be good to go.
-4. [ ] check the READMEs in both `webdriver-precore` and `webdriver-examples` are up to date, particularly the examples
-5. [ ] rebuild and push the `haskell` and `webdriver-precore` docker images (see the `dev` folder)
+3. [ ] build all with cabal.project files pointing to the latest Stackage nightly
+4. [ ] run all unit tests in `webdriver-precore`
+5. [ ] run all unit tests in `webdriver-examples` - note these may be a bit flaky depending on how "the internet" is running. Failures in these demo tests don't necessarily mean the precore API is failing, as long as the integration between the driver and the API is OK we should be good to go.
+6. [ ] check the READMEs in both `webdriver-precore` and `webdriver-examples` are up to date, particularly the examples
+7. [ ] rebuild and push the `haskell` and `webdriver-precore` docker images (see the `dev` folder)
    - test the dev-container still works in line with the instructions in the `webdriver-examples` README
-6. [ ] check what version number changes are required as per [PVP](https://pvp.haskell.org/#decision-tree)
+8. [ ] check what version number changes are required as per [PVP](https://pvp.haskell.org/#decision-tree)
    - documentation only changes do not require a version change
-7. [ ] change version in cabal files
-8. [ ] push a git release tag
-9. [ ] update the changelog for both `webdriver-precore` and `webdriver-examples` - INCLUDE THE DATE AS PER THE TEMPLATE
-10. [ ] push release to Hackage, source and docs - see `dev` folder
-11. [ ] update Stackage
-12. [ ] announce (major versions)
-13. [ ] delete all candidates
+9. [ ] change version in cabal files
+10. [ ] push a git release tag
+11. [ ] update the changelog for both `webdriver-precore` and `webdriver-examples` - INCLUDE THE DATE AS PER THE TEMPLATE
+12. [ ] push release to Hackage, source and docs - see `dev` folder
+13. [ ] update Stackage
+14. [ ] announce (major versions)
+15. [ ] delete all candidates
