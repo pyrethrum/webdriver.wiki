@@ -17,4 +17,5 @@ Releases are somewhat manual at this stage.
 8. [ ] push a git release tag
 9. [ ] update the changelog for both `webdriver-precore` and `webdriver-examples` - INCLUDE THE DATE AS PER THE TEMPLATE
 10. [ ] push release to Hackage, source and docs - see `dev` folder
-9. [ ] update Stackage
+11. [ ] update Stackage
+12. [ ] announce (major versions)
