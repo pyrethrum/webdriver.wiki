@@ -20,5 +20,5 @@ Releases are somewhat manual at this stage.
 12. [ ] push release to Hackage, source and docs - see `dev` folder
 13. [ ] update Stackage
 14. [ ] add github release
-14. [ ] announce (major versions)
-15. [ ] delete all candidates
+15. [ ] announce (major versions)
+16. [ ] delete all candidates
